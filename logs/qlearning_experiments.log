@@ -88,3 +88,93 @@
 2026-06-25 20:53:30,068 | INFO | Episode 2000/2000 | return=3.00 | steps=18 | avg_return=-25.55
 2026-06-25 20:53:30,069 | INFO | Training complete | {'experiment_name': 'Epsilon 0.3', 'total_episodes': 2000, 'total_steps': 49872, 'average_return': -25.551, 'average_steps': 24.936, 'final_return': 3.0, 'best_return': 8.0}
 2026-06-25 20:53:30,077 | INFO | Evaluation complete | {'evaluation_episodes': 100, 'mean_return': 8.0, 'mean_steps': 13.0}
+2026-06-25 21:35:31,740 | INFO | Starting training: Baseline
+2026-06-25 21:35:31,740 | INFO | Hyperparameters | alpha=0.1 | epsilon=0.1 | gamma=0.9 | episodes=2000
+2026-06-25 21:35:31,746 | INFO | Episode 1/2000 | return=-470.00 | steps=200 | avg_return=-470.00
+2026-06-25 21:35:31,850 | INFO | Episode 200/2000 | return=6.00 | steps=15 | avg_return=-73.32
+2026-06-25 21:35:31,876 | INFO | Episode 400/2000 | return=5.00 | steps=16 | avg_return=-35.64
+2026-06-25 21:35:31,904 | INFO | Episode 600/2000 | return=8.00 | steps=13 | avg_return=-23.45
+2026-06-25 21:35:31,930 | INFO | Episode 800/2000 | return=8.00 | steps=13 | avg_return=-17.15
+2026-06-25 21:35:31,956 | INFO | Episode 1000/2000 | return=7.00 | steps=14 | avg_return=-13.28
+2026-06-25 21:35:31,984 | INFO | Episode 1200/2000 | return=8.00 | steps=13 | avg_return=-10.57
+2026-06-25 21:35:32,011 | INFO | Episode 1400/2000 | return=8.00 | steps=13 | avg_return=-8.77
+2026-06-25 21:35:32,037 | INFO | Episode 1600/2000 | return=-26.00 | steps=20 | avg_return=-7.41
+2026-06-25 21:35:32,063 | INFO | Episode 1800/2000 | return=-32.00 | steps=17 | avg_return=-6.35
+2026-06-25 21:35:32,090 | INFO | Episode 2000/2000 | return=-4.00 | steps=16 | avg_return=-5.49
+2026-06-25 21:35:32,090 | INFO | Training complete | {'experiment_name': 'Baseline', 'total_episodes': 2000, 'total_steps': 39070, 'average_return': -5.489, 'average_steps': 19.535, 'final_return': -4.0, 'best_return': 8.0}
+2026-06-25 21:35:32,099 | INFO | Evaluation complete | {'evaluation_episodes': 100, 'mean_return': 8.0, 'mean_steps': 13.0}
+2026-06-25 21:35:56,095 | INFO | Starting training: Alpha 0.01
+2026-06-25 21:35:56,095 | INFO | Hyperparameters | alpha=0.01 | epsilon=0.1 | gamma=0.9 | episodes=2000
+2026-06-25 21:35:56,100 | INFO | Episode 1/2000 | return=-470.00 | steps=200 | avg_return=-470.00
+2026-06-25 21:35:56,408 | INFO | Episode 200/2000 | return=-219.00 | steps=177 | avg_return=-266.68
+2026-06-25 21:35:56,637 | INFO | Episode 400/2000 | return=-281.00 | steps=200 | avg_return=-223.66
+2026-06-25 21:35:56,783 | INFO | Episode 600/2000 | return=-58.00 | steps=61 | avg_return=-181.27
+2026-06-25 21:35:56,870 | INFO | Episode 800/2000 | return=7.00 | steps=14 | avg_return=-148.11
+2026-06-25 21:35:56,927 | INFO | Episode 1000/2000 | return=5.00 | steps=16 | avg_return=-123.03
+2026-06-25 21:35:56,959 | INFO | Episode 1200/2000 | return=-23.00 | steps=17 | avg_return=-102.94
+2026-06-25 21:35:56,986 | INFO | Episode 1400/2000 | return=6.00 | steps=15 | avg_return=-87.98
+2026-06-25 21:35:57,013 | INFO | Episode 1600/2000 | return=8.00 | steps=13 | avg_return=-76.60
+2026-06-25 21:35:57,040 | INFO | Episode 1800/2000 | return=-2.00 | steps=14 | avg_return=-67.86
+2026-06-25 21:35:57,069 | INFO | Episode 2000/2000 | return=8.00 | steps=13 | avg_return=-60.82
+2026-06-25 21:35:57,069 | INFO | Training complete | {'experiment_name': 'Alpha 0.01', 'total_episodes': 2000, 'total_steps': 116655, 'average_return': -60.8235, 'average_steps': 58.3275, 'final_return': 8.0, 'best_return': 8.0}
+2026-06-25 21:35:57,079 | INFO | Evaluation complete | {'evaluation_episodes': 100, 'mean_return': 8.0, 'mean_steps': 13.0}
+2026-06-25 21:35:58,035 | INFO | Starting training: Alpha 0.001
+2026-06-25 21:35:58,035 | INFO | Hyperparameters | alpha=0.001 | epsilon=0.1 | gamma=0.9 | episodes=2000
+2026-06-25 21:35:58,037 | INFO | Episode 1/2000 | return=-470.00 | steps=200 | avg_return=-470.00
+2026-06-25 21:35:58,362 | INFO | Episode 200/2000 | return=-326.00 | steps=200 | avg_return=-283.86
+2026-06-25 21:35:58,684 | INFO | Episode 400/2000 | return=-290.00 | steps=200 | avg_return=-275.93
+2026-06-25 21:35:58,994 | INFO | Episode 600/2000 | return=-245.00 | steps=200 | avg_return=-271.83
+2026-06-25 21:35:59,300 | INFO | Episode 800/2000 | return=-281.00 | steps=200 | avg_return=-267.99
+2026-06-25 21:35:59,606 | INFO | Episode 1000/2000 | return=-243.00 | steps=174 | avg_return=-264.64
+2026-06-25 21:35:59,919 | INFO | Episode 1200/2000 | return=-272.00 | steps=200 | avg_return=-262.87
+2026-06-25 21:36:00,212 | INFO | Episode 1400/2000 | return=-290.00 | steps=200 | avg_return=-260.66
+2026-06-25 21:36:00,527 | INFO | Episode 1600/2000 | return=-272.00 | steps=200 | avg_return=-258.82
+2026-06-25 21:36:00,811 | INFO | Episode 1800/2000 | return=-299.00 | steps=200 | avg_return=-256.03
+2026-06-25 21:36:01,085 | INFO | Episode 2000/2000 | return=-140.00 | steps=143 | avg_return=-252.86
+2026-06-25 21:36:01,085 | INFO | Training complete | {'experiment_name': 'Alpha 0.001', 'total_episodes': 2000, 'total_steps': 371233, 'average_return': -252.8645, 'average_steps': 185.6165, 'final_return': -140.0, 'best_return': -11.0}
+2026-06-25 21:36:01,196 | INFO | Evaluation complete | {'evaluation_episodes': 100, 'mean_return': -200.0, 'mean_steps': 200.0}
+2026-06-25 21:36:01,503 | INFO | Starting training: Alpha 0.2
+2026-06-25 21:36:01,504 | INFO | Hyperparameters | alpha=0.2 | epsilon=0.1 | gamma=0.9 | episodes=2000
+2026-06-25 21:36:01,505 | INFO | Episode 1/2000 | return=-470.00 | steps=200 | avg_return=-470.00
+2026-06-25 21:36:01,577 | INFO | Episode 200/2000 | return=7.00 | steps=14 | avg_return=-44.46
+2026-06-25 21:36:01,604 | INFO | Episode 400/2000 | return=7.00 | steps=14 | avg_return=-21.13
+2026-06-25 21:36:01,632 | INFO | Episode 600/2000 | return=-7.00 | steps=19 | avg_return=-13.11
+2026-06-25 21:36:01,660 | INFO | Episode 800/2000 | return=8.00 | steps=13 | avg_return=-9.32
+2026-06-25 21:36:01,689 | INFO | Episode 1000/2000 | return=8.00 | steps=13 | avg_return=-7.52
+2026-06-25 21:36:01,715 | INFO | Episode 1200/2000 | return=-4.00 | steps=16 | avg_return=-5.87
+2026-06-25 21:36:01,741 | INFO | Episode 1400/2000 | return=8.00 | steps=13 | avg_return=-4.62
+2026-06-25 21:36:01,767 | INFO | Episode 1600/2000 | return=4.00 | steps=17 | avg_return=-3.71
+2026-06-25 21:36:01,793 | INFO | Episode 1800/2000 | return=8.00 | steps=13 | avg_return=-3.05
+2026-06-25 21:36:01,820 | INFO | Episode 2000/2000 | return=-22.00 | steps=16 | avg_return=-2.57
+2026-06-25 21:36:01,820 | INFO | Training complete | {'experiment_name': 'Alpha 0.2', 'total_episodes': 2000, 'total_steps': 35131, 'average_return': -2.573, 'average_steps': 17.5655, 'final_return': -22.0, 'best_return': 8.0}
+2026-06-25 21:36:01,828 | INFO | Evaluation complete | {'evaluation_episodes': 100, 'mean_return': 8.0, 'mean_steps': 13.0}
+2026-06-25 21:36:02,108 | INFO | Starting training: Epsilon 0.2
+2026-06-25 21:36:02,108 | INFO | Hyperparameters | alpha=0.1 | epsilon=0.2 | gamma=0.9 | episodes=2000
+2026-06-25 21:36:02,110 | INFO | Episode 1/2000 | return=-560.00 | steps=200 | avg_return=-560.00
+2026-06-25 21:36:02,224 | INFO | Episode 200/2000 | return=-24.00 | steps=18 | avg_return=-98.00
+2026-06-25 21:36:02,256 | INFO | Episode 400/2000 | return=-4.00 | steps=16 | avg_return=-52.95
+2026-06-25 21:36:02,286 | INFO | Episode 600/2000 | return=8.00 | steps=13 | avg_return=-36.78
+2026-06-25 21:36:02,317 | INFO | Episode 800/2000 | return=-2.00 | steps=14 | avg_return=-29.03
+2026-06-25 21:36:02,348 | INFO | Episode 1000/2000 | return=-12.00 | steps=15 | avg_return=-24.01
+2026-06-25 21:36:02,379 | INFO | Episode 1200/2000 | return=4.00 | steps=17 | avg_return=-20.75
+2026-06-25 21:36:02,410 | INFO | Episode 1400/2000 | return=-24.00 | steps=18 | avg_return=-18.50
+2026-06-25 21:36:02,440 | INFO | Episode 1600/2000 | return=-2.00 | steps=14 | avg_return=-16.81
+2026-06-25 21:36:02,470 | INFO | Episode 1800/2000 | return=-12.00 | steps=15 | avg_return=-15.59
+2026-06-25 21:36:02,499 | INFO | Episode 2000/2000 | return=-2.00 | steps=14 | avg_return=-14.40
+2026-06-25 21:36:02,500 | INFO | Training complete | {'experiment_name': 'Epsilon 0.2', 'total_episodes': 2000, 'total_steps': 44064, 'average_return': -14.4015, 'average_steps': 22.032, 'final_return': -2.0, 'best_return': 8.0}
+2026-06-25 21:36:02,508 | INFO | Evaluation complete | {'evaluation_episodes': 100, 'mean_return': 8.0, 'mean_steps': 13.0}
+2026-06-25 21:36:02,834 | INFO | Starting training: Epsilon 0.3
+2026-06-25 21:36:02,834 | INFO | Hyperparameters | alpha=0.1 | epsilon=0.3 | gamma=0.9 | episodes=2000
+2026-06-25 21:36:02,836 | INFO | Episode 1/2000 | return=-506.00 | steps=200 | avg_return=-506.00
+2026-06-25 21:36:02,955 | INFO | Episode 200/2000 | return=0.00 | steps=21 | avg_return=-125.52
+2026-06-25 21:36:02,990 | INFO | Episode 400/2000 | return=-8.00 | steps=20 | avg_return=-69.75
+2026-06-25 21:36:03,024 | INFO | Episode 600/2000 | return=-45.00 | steps=21 | avg_return=-51.51
+2026-06-25 21:36:03,059 | INFO | Episode 800/2000 | return=7.00 | steps=14 | avg_return=-41.98
+2026-06-25 21:36:03,094 | INFO | Episode 1000/2000 | return=-3.00 | steps=15 | avg_return=-36.62
+2026-06-25 21:36:03,132 | INFO | Episode 1200/2000 | return=2.00 | steps=19 | avg_return=-33.31
+2026-06-25 21:36:03,167 | INFO | Episode 1400/2000 | return=-21.00 | steps=24 | avg_return=-30.63
+2026-06-25 21:36:03,202 | INFO | Episode 1600/2000 | return=-36.00 | steps=21 | avg_return=-28.57
+2026-06-25 21:36:03,236 | INFO | Episode 1800/2000 | return=-6.00 | steps=18 | avg_return=-26.83
+2026-06-25 21:36:03,271 | INFO | Episode 2000/2000 | return=3.00 | steps=18 | avg_return=-25.55
+2026-06-25 21:36:03,271 | INFO | Training complete | {'experiment_name': 'Epsilon 0.3', 'total_episodes': 2000, 'total_steps': 49872, 'average_return': -25.551, 'average_steps': 24.936, 'final_return': 3.0, 'best_return': 8.0}
+2026-06-25 21:36:03,280 | INFO | Evaluation complete | {'evaluation_episodes': 100, 'mean_return': 8.0, 'mean_steps': 13.0}
